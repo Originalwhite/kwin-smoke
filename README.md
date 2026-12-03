@@ -7,6 +7,8 @@ Windows turn into a GPU-simulated smoke fluid. Closing windows dissolve and drif
 windows form out of a swirling cloud, and dragged or resized windows break up into smoke that
 condenses back when they stop. By default the smoke takes its colours from the window itself.
 
+**[Watch the demo video](media/demo.mp4)**
+
 The fluid simulation, shaders and animation choreography come from hyprimate and are used nearly
 verbatim. This project adds the KWin plumbing around them, plus a few extras.
 
@@ -57,6 +59,8 @@ If the effect ever misbehaves, this disables it immediately:
     qdbus6 org.kde.KWin /KWin reconfigure
 
 ## Settings
+
+![The kwin-smoke settings page in System Settings](media/settings.png)
 
 All settings live in `~/.config/kwinrc` under `[Effect-hyprsmoke]` and can be changed in the
 settings page or with `kwriteconfig6`.
