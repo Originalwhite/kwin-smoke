@@ -7,7 +7,6 @@ Windows turn into a GPU-simulated smoke fluid. Closing windows dissolve and drif
 windows form out of a swirling cloud, and dragged or resized windows break up into smoke that
 condenses back when they stop. By default the smoke takes its colours from the window itself.
 
-**[Watch the demo video](media/demo.mp4)**
 https://github.com/user-attachments/assets/c661d1a3-7eef-416d-9cb7-2ce31a03a9e9
 
 The fluid simulation, shaders and animation choreography come from hyprimate and are used nearly
