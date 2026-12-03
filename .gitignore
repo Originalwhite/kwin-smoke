@@ -1,0 +1,9 @@
+/build/
+/dev/stage/
+/dev/dump/
+/dev/nested.bus
+*.log
+# Local notes with machine-specific details
+/HANDOFF.md
+/dev/testconfig/*
+!/dev/testconfig/kwinrc

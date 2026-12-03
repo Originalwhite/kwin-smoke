@@ -1,0 +1,10 @@
+{
+    "KPlugin": {
+        "Name": "Smoke",
+        "Description": "Windows dissolve into, move as, and form out of simulated smoke (port of hyprimate)",
+        "Category": "Appearance",
+        "EnabledByDefault": false,
+        "License": "MIT"
+    },
+    "X-KDE-ConfigModule": "kwin_hyprsmoke_config"
+}
